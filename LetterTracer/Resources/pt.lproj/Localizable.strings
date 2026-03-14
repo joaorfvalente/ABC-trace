@@ -1,0 +1,36 @@
+/* ──── App ──── */
+"app_name"                  = "Prompt Pronto";
+
+/* ──── Home ──── */
+"home_title"                = "Aprende a Escrever!";
+
+/* ──── Categories ──── */
+"category_uppercase"        = "Letras\nMaiúsculas";
+"category_lowercase"        = "Letras\nMinúsculas";
+"category_numbers"          = "Números";
+"category_words"            = "Palavras";
+
+/* ──── Tracing ──── */
+"tracing_instruction"       = "Segue a linha!";
+"back"                      = "Voltar";
+"try_again"                 = "Tentar Outra Vez";
+"next"                      = "Seguinte";
+
+/* ──── Praise ──── */
+"praise_well_done"          = "Muito bem! ⭐️";
+"praise_excellent"          = "Excelente! 🌟";
+"praise_great_job"          = "Óptimo trabalho! 🎉";
+
+/* ──── Progress ──── */
+"progress"                  = "Progresso";
+"characters_completed"      = "completos";
+
+/* ──── Settings ──── */
+"settings_title"            = "Definições para Pais";
+"settings_language"         = "Idioma";
+"settings_sound"            = "Som";
+"settings_reset_progress"   = "Repor Progresso";
+"settings_confirm_reset"    = "Repor todo o progresso? Esta acção não pode ser desfeita.";
+"settings_reset_confirm"    = "Repor";
+"settings_cancel"           = "Cancelar";
+"settings_reset_done"       = "Progresso reposto!";

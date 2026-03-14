@@ -1,0 +1,36 @@
+/* ──── App ──── */
+"app_name"                  = "Prompt Pronto";
+
+/* ──── Home ──── */
+"home_title"                = "Learn to Write!";
+
+/* ──── Categories ──── */
+"category_uppercase"        = "Uppercase\nLetters";
+"category_lowercase"        = "Lowercase\nLetters";
+"category_numbers"          = "Numbers";
+"category_words"            = "Words";
+
+/* ──── Tracing ──── */
+"tracing_instruction"       = "Trace the letter!";
+"back"                      = "Back";
+"try_again"                 = "Try Again";
+"next"                      = "Next";
+
+/* ──── Praise ──── */
+"praise_well_done"          = "Well done! ⭐️";
+"praise_excellent"          = "Excellent! 🌟";
+"praise_great_job"          = "Great job! 🎉";
+
+/* ──── Progress ──── */
+"progress"                  = "Progress";
+"characters_completed"      = "completed";
+
+/* ──── Settings ──── */
+"settings_title"            = "Parent Settings";
+"settings_language"         = "Language";
+"settings_sound"            = "Sound";
+"settings_reset_progress"   = "Reset Progress";
+"settings_confirm_reset"    = "Reset all progress? This cannot be undone.";
+"settings_reset_confirm"    = "Reset";
+"settings_cancel"           = "Cancel";
+"settings_reset_done"       = "Progress reset!";
